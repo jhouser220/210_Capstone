@@ -1,0 +1,41 @@
+base_policy,llm_opening,screen,known_hits,library_size,pool,hits,round_hits,picks_sha
+AssayFormer,none,U_1733_merged,169,18385,18383,64,,301f4f9c863d9423
+AF + DepMap,none,U_1733_merged,169,18385,18383,65,,877a1736d0807279
+AssayFormer,none,U_1735_dec,126,19008,19008,85,,f896ea6a0af310ba
+AF + DepMap,none,U_1735_dec,126,19008,19008,82,,7d06fffcb5bc516b
+AssayFormer,none,U_1736_dec,1189,19008,19008,522,,a46ef9cf2bcede7b
+AF + DepMap,none,U_1736_dec,1189,19008,19008,513,,12687691a819d0e6
+AssayFormer,none,1827,61,19007,19007,23,,d939f77eb7253dc3
+AF + DepMap,none,1827,61,19007,19007,26,,459a20e589f516b5
+AssayFormer,none,1830,88,18984,18984,29,,c86c1f9f54d218b0
+AF + DepMap,none,1830,88,18984,18984,35,,e246dca3f08cc32f
+AssayFormer,none,U_1863_inc,50,18458,18040,0,,a79a320774b9783f
+AF + DepMap,none,U_1863_inc,50,18458,18040,0,,a79a320774b9783f
+AssayFormer,none,1900,898,19009,19009,76,,a2daff7530a5d91d
+AF + DepMap,none,1900,898,19009,19009,80,,9b2248c1f674444b
+AssayFormer,none,1905,699,19007,19007,44,,cfcfc921ba509cb3
+AF + DepMap,none,1905,699,19007,19007,59,,64d1fcf54b9b5014
+AssayFormer,none,1953,869,19580,19541,198,,a734617040360633
+AF + DepMap,none,1953,869,19580,19541,215,,8146853626f2467d
+AssayFormer,none,1985,216,18873,18873,51,,11a7425202c6b721
+AF + DepMap,none,1985,216,18873,18873,85,,79ac54c621815b42
+AssayFormer,none,U_1987_merged,428,20671,20671,70,,d658fa7ed35967b5
+AF + DepMap,none,U_1987_merged,428,20671,20671,79,,1a65cf9328f07bcb
+AssayFormer,none,2054,944,18652,18652,61,,bf264f4b8db9fa28
+AF + DepMap,none,2054,944,18652,18652,65,,6ac4b24e9cdf017a
+AssayFormer,none,2060,103,20670,20670,10,,ff101c5c46aae017
+AF + DepMap,none,2060,103,20670,20670,23,,07402c4196253c04
+AssayFormer,none,2076,212,19007,19007,18,,f244e0174239a23a
+AF + DepMap,none,2076,212,19007,19007,28,,d91d280eac9cc4c8
+AssayFormer,none,2404,89,19005,19005,22,,d70f5a120ff70e7f
+AF + DepMap,none,2404,89,19005,19005,29,,5bc302ea1de91209
+AssayFormer,none,U_2422_merged,571,18800,18800,42,,503bfc18dfb236bb
+AF + DepMap,none,U_2422_merged,571,18800,18800,39,,639660a7117abfe6
+AssayFormer,none,U_2423_merged,225,18811,18811,66,,5850a103bb5760bf
+AF + DepMap,none,U_2423_merged,225,18811,18811,94,,02b4c0fd592e5dcd
+AssayFormer,none,U_2427_dec,283,18800,18800,28,,b53c627fb18f1b74
+AF + DepMap,none,U_2427_dec,283,18800,18800,33,,e39493f432745f14
+AssayFormer,none,2462,706,19012,19004,258,,7fa9a2f33bc8b4ab
+AF + DepMap,none,2462,706,19012,19004,271,,a74b9b35982ae0ea
+AssayFormer,none,2466,88,18734,18734,43,,2ea122b9f8b09f27
+AF + DepMap,none,2466,88,18734,18734,50,,fc218a8af8235362
